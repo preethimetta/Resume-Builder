@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SmartResume</title>
+  <link rel="stylesheet" href="resumetem.css" />
+</head>
+<body>
+  <div class="resume-container">
+    <div class="resume">
+      <header>
+        <h1 contenteditable="true">Your Name</h1>
+        <p contenteditable="true">your.email@example.com | +91 ***** ***** | LinkedIn | Portfolio</p>
+      </header>
+
+      <section>
+        <h2>Summary</h2>
+        <p contenteditable="true">
+          A motivated student/professional seeking opportunities to grow and contribute in a dynamic work environment.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <p contenteditable="true">
+          Bachelor of Science in Computer Science<br />
+          XYZ University – 2020–2024
+        </p>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <ul contenteditable="true">
+          <li>HTML & CSS</li>
+          <li>JavaScript</li>
+          <li>Team Collaboration</li>
+          <li>Time Management</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <p contenteditable="true">
+          Intern – ABC Company (Summer 2023)<br />
+          - Assisted with frontend development<br />
+          - Participated in agile team meetings
+        </p>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <p contenteditable="true">
+          SmartResume (2025)<br />
+          - Designed and built a live-edit resume tool using only HTML and CSS.
+        </p>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <button onclick="window.print()">🖨️ Print / Save as PDF</button>
+    <p class="copyright">© 2025 Preethi. All rights reserved.</p>
+  </footer>
+</body>
+</html>
